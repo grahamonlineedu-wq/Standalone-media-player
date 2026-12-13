@@ -1,0 +1,44 @@
+{
+  "name": "proplayer",
+  "version": "1.0.0",
+  "description": "ProPlayer - Music, in its element. HiFi streaming + local files.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:generate": "drizzle-kit generate:pg",
+    "db:push": "drizzle-kit push:pg",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next-auth": "^4.24.7",
+    "@auth/drizzle-adapter": "^1.1.0",
+    "drizzle-orm": "^0.31.2",
+    "@neondatabase/serverless": "^0.9.3",
+    "hls.js": "^1.5.13",
+    "@aws-sdk/client-s3": "^3.614.0",
+    "zod": "^3.23.8",
+    "openai": "^4.52.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "drizzle-kit": "^0.22.8",
+    "tailwindcss": "^3.4.4",
+    "postcss": "^8.4.39",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
