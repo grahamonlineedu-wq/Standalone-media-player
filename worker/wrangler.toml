@@ -1,0 +1,10 @@
+name = "standalone-media-player-api"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+DATABASE_URL = "postgresql://user:pass@ep-xxx.us-east-2.aws.neon.tech/neondb"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "proplayer-audio"
