@@ -50,6 +50,8 @@
     }
     .status { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--success); font-weight: 500; }
     .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); animation: pulse 2s infinite; }
+    .status.offline { color: var(--danger); }
+    .status.offline .status-dot { background: var(--danger); }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
     
     .tabs { display: flex; gap: 4px; margin-bottom: 24px; background: var(--bg-secondary); padding: 6px; border-radius: var(--radius); box-shadow: var(--shadow); }
